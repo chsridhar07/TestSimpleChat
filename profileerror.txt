@@ -1,0 +1,182 @@
+[00:10:01.640][tid:000011c4.00001780][INFO]           Device cleanup queued
+Log file created 2026-11-15 at 00:10:01
+UTC-00:00
+Origin: C:\Program Files\FSLogix\Apps\frxsvc.exe (Version 3.25.822.19044)
+Windows 10.0.26100  (Windows 10 Enterprise multi-session 64-bit)
+Computer Name: P-KVD11M-5    User Name: SYSTEM
+WinDir: C:\Windows
+User Profile: C:\Windows\system32\config\systemprofile
+Profile Version: 6
+Installed system RAM: 65484 MB  (load: 13 %)
+
+FSLogix Service Version 3.25.822.19044  Status: RUNNING
+FSLogix Kernel Driver Version 3.25.822.19044  Status: RUNNING
+FSLogix Kernel Virtualization Driver Version 3.25.822.19044  Status: RUNNING
+---------------------------------------------------------------
+[00:10:01.640][tid:000011c4.000044b4][INFO]           ===== Begin Session: Remove Unused Device Information
+[00:10:01.641][tid:000011c4.000044b4][INFO]            Devices removed: 0. Errors: 0
+[00:10:01.641][tid:000011c4.000044b4][INFO]           ===== End Session: Remove Unused Device Information
+[23:01:15.257][tid:000011c4.00005318][INFO]           ===== Begin Session: Unlock
+[23:01:15.257][tid:000011c4.00005318][INFO]            User: S-1-5-21-2894739049-3207450150-858951669-500 (kvdadmin)
+[23:01:15.257][tid:000011c4.00005318][INFO]            Configuration setting not found: SOFTWARE\FSLogix\Profiles\LogonSyncMutexTimeout.  Using default: 60000
+[23:01:15.257][tid:000011c4.00005318][INFO]            Acquired unlock lock for user kvdadmin (SID=S-1-5-21-2894739049-3207450150-858951669-500) (Elapsed time: 0)
+[23:01:15.257][tid:000011c4.00005318][INFO]            Session configuration read (REG_SZ): SOFTWARE\Policies\FSLogix\ODFC\Sessions\S-1-5-21-2894739049-3207450150-858951669-500\ActivityId = '7796130c-d0fa-403e-ad9b-6233ec0ec320'
+[23:01:15.257][tid:000011c4.00005318][INFO]           ===== End Session: Unlock
+[23:37:54.250][tid:000011c4.00003d5c][INFO]           ===== Begin Session: Logon
+[23:37:54.250][tid:000011c4.00003d5c][INFO]            User: S-1-12-3-3045568707-1114791724-1607534977-1278994563 (schunduru)
+[23:37:54.250][tid:000011c4.00003d5c][INFO]            Configuration setting not found: SOFTWARE\FSLogix\Profiles\LogonSyncMutexTimeout.  Using default: 60000
+[23:37:54.250][tid:000011c4.00003d5c][INFO]            Acquired logon lock for user schunduru (SID=S-1-12-3-3045568707-1114791724-1607534977-1278994563) (Elapsed time: 0)
+[23:37:54.250][tid:000011c4.00003d5c][INFO]            Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\LogonStage = '0'(Logon)
+[23:37:54.250][tid:000011c4.00003d5c][INFO]           ===== Begin Session:  LoadProfile: schunduru
+[23:37:54.250][tid:000011c4.00003d5c][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\Enabled.  Data: 1
+[23:37:54.250][tid:000011c4.00003d5c][INFO]             User: schunduru. SID: S-1-12-3-3045568707-1114791724-1607534977-1278994563.
+[23:37:54.250][tid:000011c4.00003d5c][INFO]             Include group SID: S-1-5-21-2894739049-3207450150-858951669-1000
+[23:37:54.250][tid:000011c4.00003d5c][INFO]             Exclude group SID: S-1-5-21-2894739049-3207450150-858951669-1001
+[23:37:54.250][tid:000011c4.00003d5c][INFO]             User is a member of the include group
+[23:37:54.250][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\IgnoreNonWVD.  Using default: 0
+[23:37:54.250][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\CleanupRecycleBin = '0'
+[23:37:54.250][tid:000011c4.00003d5c][INFO]             Status set to 200: Setup in progress
+[23:37:54.250][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\RedirectType.  Using default: 2
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\FrxshellErrorCode = '0'
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\FrxshellStatus = '200'
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\FrxshellReason = '5'
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\ReAttachAttempted = '0'
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\VolumeWaitTimeMS.  Using default: 20000
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\DeleteLocalProfileWhenVHDShouldApply.  Data: 1
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\FSLogixShellPath.  Using default: 
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\AccessNetworkAsComputerObject.  Data: 1
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Accessing network as computer object
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\AttachVHDSDDL.  Using default: 
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Session configuration wrote (REG_SZ): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\AttachVHDSDDL = 'D:AI(A;;GA;;;SY)(A;;GA;;;BA)(A;;GA;;;BU)(A;;GA;;;WD)(A;;GA;;;RC)(A;;GA;;;AC)S:(ML;;NW;;;LW)'
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\ProfileType.  Data: 0
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Profile type: Normal
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration Read (REG_SZ): SOFTWARE\FSLogix\Profiles\CCDLocations.  Data: type=azure,connectionString="DefaultEndpointsProtocol=https;AccountName=kvdprofiles2;AccountKey=|REDACTED CRED|;EndpointSuffix=core.usgovcloudapi.net"
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration Read (REG_SZ): SOFTWARE\FSLogix\Profiles\VHDLocations.  Data: 
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             CCDLocations found - will use a Cloud Disk
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\DiffDiskParentFolderPath.  Using default: C:\Windows\TEMP\
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\ClearCacheOnLogoff.  Data: 1
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\ClearCacheOnForcedUnregister.  Data: 0
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\CcdUnregisterTimeout.  Using default: 0
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\HealthyProvidersRequiredForRegister.  Using default: 0
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\HealthyProvidersRequiredForUnregister.  Using default: 1
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\CCDMachineId.  Using default: P-KVD11M-5
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\FlipFlopProfileDirectoryName.  Data: 0
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration Read (REG_SZ): SOFTWARE\FSLogix\Profiles\SIDDirNamePattern.  Data: Profile_%userdomain%-%username%
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration Read (REG_SZ): SOFTWARE\FSLogix\Profiles\VHDNamePattern.  Data: Profile_%userdomain%-%username%
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration Read (REG_SZ): SOFTWARE\FSLogix\Profiles\VolumeType.  Data: VHDX
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration Read (REG_SZ): SOFTWARE\FSLogix\Profiles\SIDDirNameMatch.  Data: Profile_%userdomain%-%username%
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration Read (REG_SZ): SOFTWARE\FSLogix\Profiles\VHDNameMatch.  Data: Profile_%userdomain%-%username%
+[23:37:54.266][tid:000011c4.00003d5c][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\NoProfileContainingFolder.  Data: 0
+[23:37:54.764][tid:000011c4.00003d5c][INFO]             DiskContext::find returning after 499 milliseconds
+[23:37:55.163][tid:000011c4.00003d5c][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\LockedRetryInterval.  Data: 15
+[23:37:55.163][tid:000011c4.00003d5c][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\LockedRetryCount.  Data: 3
+[23:37:55.163][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\SIDDirSDDL.  Using default: 
+[23:37:55.185][tid:000011c4.00003d5c][INFO]             DiskContext::lockWithStrategy returning after 415 milliseconds
+[23:37:56.355][tid:000011c4.00003d5c][INFO]             Profile VHD Path: F:\ProgramData\FSLogix\Proxy\Profile_OIG-schunduru\Profile_OIG-schunduru.VHDX
+[23:37:56.355][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\SizeInMBs.  Using default: 30000
+[23:37:56.365][tid:000011c4.00003d5c][INFO]             Do Nothing, SizeInBytes: 30000.00 MB <= VirtualDiskSize: 30000.00 MB
+[23:37:56.365][tid:000011c4.00003d5c][INFO]             User Profile Path: C:\Users\schunduru.FSL0
+[23:47:56.434][tid:000011c4.000011c8][INFO]             Volume attach event
+[23:47:56.455][tid:000011c4.00003d5c][ERROR:00000079]   Failed to attach VHD. (The semaphore timeout period has expired.)
+[23:47:56.455][tid:000011c4.00003d5c][INFO]             VHD(x) attach request returning after 600087 milliseconds
+[23:47:56.455][tid:000011c4.00003d5c][INFO]             Status set to 12: Cannot attach to virtual disk
+[23:47:56.455][tid:000011c4.00003d5c][INFO]             ErrorCode set to 121 - Message: The semaphore timeout period has expired.
+[23:47:56.455][tid:000011c4.00003d5c][ERROR:00000079]   AttachVirtualDisk error for user: schunduru, path: F:\ProgramData\FSLogix\Proxy\Profile_OIG-schunduru\Profile_OIG-schunduru.VHDX (The semaphore timeout period has expired.)
+[23:47:56.455][tid:000011c4.00003d5c][INFO]             Error. Cleaning up.
+[23:47:56.455][tid:000011c4.00003d5c][INFO]             Reason set to 9: Profile load failed
+[23:47:56.470][tid:000011c4.000011c8][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\ReAttachRetryCount.  Data: 3
+[23:47:56.470][tid:000011c4.000011c8][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\ReAttachIntervalSeconds.  Data: 15
+[23:47:56.470][tid:000011c4.000011c8][INFO]           ===== Begin Session:   Volume re-attach
+[23:47:56.473][tid:000011c4.000011c8][INFO]              Session configuration read (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\LogonStage = '0'(Logon)
+[23:47:56.473][tid:000011c4.000011c8][INFO]              Session configuration read (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-5-21-2894739049-3207450150-858951669-500\LogonStage = '5'(Logon_Complete)
+[23:47:56.473][tid:000011c4.000011c8][INFO]           ===== End Session:   Volume re-attach
+[23:47:56.989][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\RefCount = '0'
+[23:47:56.989][tid:000011c4.00003d5c][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\PreventLoginWithFailure.  Data: 0
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\AccessNetworkAsComputerObject = '1'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\CleanupRecycleBin = '0'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\ClearCacheOnLogoff = '1'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\ClearCacheOnForcedUnregister = '0'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\DeleteLocalProfileWhenVHDShouldApply = '1'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\FrxshellErrorCode = '0'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\FrxshellStatus = '200'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\FrxshellReason = '5'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\LockedRetryCount = '3'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\LockedRetryInterval = '15'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\NoProfileContainingFolder = '0'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\ProfileType = '0'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\ReAttachAttempted = '0'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\RedirectType = '2'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\RefCount = '0'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\SizeInMBs = '30000'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\WindowsSessionID = '8'
+[23:47:56.991][tid:000011c4.00003d5c][INFO]             Session configuration wrote (REG_SZ): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\AttachVHDSDDL = 'D:AI(A;;GA;;;SY)(A;;GA;;;BA)(A;;GA;;;BU)(A;;GA;;;WD)(A;;GA;;;RC)(A;;GA;;;AC)S:(ML;;NW;;;LW)'
+[23:47:56.993][tid:000011c4.00003d5c][INFO]             Session configuration wrote (REG_SZ): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\CCDMachineId = 'P-KVD11M-5'
+[23:47:56.993][tid:000011c4.00003d5c][INFO]             Session configuration wrote (REG_SZ): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\SIDDirSDDL = ''
+[23:47:56.993][tid:000011c4.00003d5c][ERROR:00000079]   LoadProfile failed. Version: 3.25.822.19044 User: schunduru. SID: S-1-12-3-3045568707-1114791724-1607534977-1278994563. SessionId: 8. FrxStatus: 31 (The semaphore timeout period has expired.)
+[23:47:56.993][tid:000011c4.00003d5c][INFO]             loadProfile time: 602733 milliseconds
+[23:47:56.993][tid:000011c4.00003d5c][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\ProfileType.  Data: 0
+[23:47:56.993][tid:000011c4.00003d5c][INFO]           ===== End Session:  LoadProfile: schunduru
+[23:47:56.993][tid:000011c4.00003d5c][INFO]           ===== End Session: Logon
+[23:47:57.003][tid:000011c4.00001068][INFO]           ===== Begin Session: Profile Directory Changed: S-1-12-3-3045568707-1114791724-1607534977-1278994563
+[23:47:57.003][tid:000011c4.00001068][INFO]            New Profile Directory: C:\Users\schunduru
+[23:47:57.003][tid:000011c4.00001068][INFO]            ErrorCode set to 121 - Message: The semaphore timeout period has expired.
+[23:47:57.004][tid:000011c4.00001068][INFO]           ===== End Session: Profile Directory Changed: S-1-12-3-3045568707-1114791724-1607534977-1278994563
+[23:47:58.991][tid:000011c4.00003d5c][INFO]           ===== Begin Session: Post Profiles Logon
+[23:47:58.993][tid:000011c4.00003d5c][INFO]            User: S-1-12-3-3045568707-1114791724-1607534977-1278994563 (schunduru)
+[23:47:58.993][tid:000011c4.00003d5c][INFO]            Configuration setting not found: SOFTWARE\FSLogix\Profiles\LogonSyncMutexTimeout.  Using default: 60000
+[23:47:58.993][tid:000011c4.00003d5c][INFO]            Acquired post logon lock for user schunduru (SID=S-1-12-3-3045568707-1114791724-1607534977-1278994563) (Elapsed time: 0)
+[23:47:58.993][tid:000011c4.00003d5c][INFO]            Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\LogonStage = '1'(PostProfilesLogon)
+[23:47:59.011][tid:000011c4.00003d5c][INFO]            Include group SID: S-1-5-21-2894739049-3207450150-858951669-1000
+[23:47:59.011][tid:000011c4.00003d5c][INFO]            Exclude group SID: S-1-5-21-2894739049-3207450150-858951669-1001
+[23:47:59.011][tid:000011c4.00003d5c][INFO]            User is a member of the include group
+[23:47:59.011][tid:000011c4.00003d5c][INFO]            Configuration setting not found: SOFTWARE\FSLogix\Profiles\IgnoreNonWVD.  Using default: 0
+[23:47:59.011][tid:000011c4.00003d5c][INFO]            Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\Enabled.  Data: 1
+[23:47:59.011][tid:000011c4.00003d5c][INFO]            Session configuration read (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\RefCount = '0'
+[23:47:59.011][tid:000011c4.00003d5c][INFO]            Checking Profile Data Export for S-1-12-3-3045568707-1114791724-1607534977-1278994563
+[23:47:59.012][tid:000011c4.00003d5c][INFO]            ErrorCode set to 121 - Message: The semaphore timeout period has expired.
+[23:47:59.014][tid:000011c4.00003d5c][WARN: 00000079]  User session for S-1-12-3-3045568707-1114791724-1607534977-1278994563 has an unexpected status. STATUS = 12 (The semaphore timeout period has expired.)
+[23:47:59.014][tid:000011c4.00003d5c][INFO]            Configuration setting not found: SOFTWARE\FSLogix\Profiles\FSLogixShellPath.  Using default: 
+[23:47:59.014][tid:000011c4.00003d5c][INFO]            Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\PreventLoginWithFailure.  Data: 0
+[23:47:59.019][tid:000011c4.00003d5c][INFO]            Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\LogonStage = '5'(Logon_Complete)
+[23:47:59.019][tid:000011c4.00003d5c][INFO]           ===== End Session: Post Profiles Logon
+[23:49:06.545][tid:000011c4.00003d5c][INFO]           ===== Begin Session: Pre Profiles Logoff
+[23:49:06.548][tid:000011c4.00003d5c][INFO]            User: S-1-12-3-3045568707-1114791724-1607534977-1278994563 (schunduru)
+[23:49:06.548][tid:000011c4.00003d5c][INFO]            Configuration setting not found: SOFTWARE\FSLogix\Profiles\LogonSyncMutexTimeout.  Using default: 60000
+[23:49:06.548][tid:000011c4.00003d5c][INFO]            Acquired pre logoff lock for user schunduru (SID=S-1-12-3-3045568707-1114791724-1607534977-1278994563) (Elapsed time: 0)
+[23:49:06.548][tid:000011c4.00003d5c][INFO]            Session configuration read (REG_SZ): SOFTWARE\Policies\FSLogix\ODFC\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\ActivityId = 'dd6e1d05-c677-4615-9e4f-68099143c390'
+[23:49:06.548][tid:000011c4.00003d5c][INFO]            Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\LogonStage = '3'(PreProfilesLogoff)
+[23:49:06.548][tid:000011c4.00003d5c][INFO]            ErrorCode set to 121 - Message: The semaphore timeout period has expired.
+[23:49:06.548][tid:000011c4.00003d5c][INFO]           ===== End Session: Pre Profiles Logoff
+[23:49:06.725][tid:000011c4.00003d5c][INFO]           ===== Begin Session: Logoff
+[23:49:06.725][tid:000011c4.00003d5c][INFO]            User: S-1-12-3-3045568707-1114791724-1607534977-1278994563 (schunduru)
+[23:49:06.725][tid:000011c4.00003d5c][INFO]            Configuration setting not found: SOFTWARE\FSLogix\Profiles\LogonSyncMutexTimeout.  Using default: 60000
+[23:49:06.725][tid:000011c4.00003d5c][INFO]            Acquired logoff lock for user schunduru (SID=S-1-12-3-3045568707-1114791724-1607534977-1278994563) (Elapsed time: 0)
+[23:49:06.725][tid:000011c4.00003d5c][INFO]            Session configuration read (REG_SZ): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\ActivityId = 'dd6e1d05-c677-4615-9e4f-68099143c390'
+[23:49:06.725][tid:000011c4.00003d5c][INFO]            Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\LogonStage = '4'(Logoff)
+[23:49:06.725][tid:000011c4.00003d5c][INFO]           ===== Begin Session:  Unload profile: schunduru
+[23:49:06.725][tid:000011c4.00003d5c][INFO]             User: schunduru. SID: S-1-12-3-3045568707-1114791724-1607534977-1278994563.
+[23:49:06.725][tid:000011c4.00003d5c][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\Enabled.  Data: 1
+[23:49:06.725][tid:000011c4.00003d5c][INFO]             Include group SID: S-1-5-21-2894739049-3207450150-858951669-1000
+[23:49:06.725][tid:000011c4.00003d5c][INFO]             Exclude group SID: S-1-5-21-2894739049-3207450150-858951669-1001
+[23:49:06.725][tid:000011c4.00003d5c][INFO]             User is a member of the include group
+[23:49:06.725][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\IgnoreNonWVD.  Using default: 0
+[23:49:06.725][tid:000011c4.00003d5c][INFO]             Session configuration read (REG_SZ): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\UserProfilePath = 'C:\Users\schunduru.FSL0'
+[23:49:06.725][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\RedirectType.  Using default: 2
+[23:49:06.725][tid:000011c4.00003d5c][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\KeepLocalDir.  Data: 0
+[23:49:06.725][tid:000011c4.00003d5c][INFO]             Session configuration read (REG_SZ): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\LocalProfilePath = ''
+[23:49:06.725][tid:000011c4.00003d5c][INFO]             Configuration Read (DWORD): SOFTWARE\FSLogix\Profiles\DeleteLocalProfileWhenVHDShouldApply.  Data: 1
+[23:49:06.725][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\DeleteProfileOnLogoff.  Using default: 1
+[23:49:06.725][tid:000011c4.00003d5c][INFO]             Configuration setting not found: SOFTWARE\FSLogix\Profiles\DeleteProfileTimeout.  Using default: 30000
+[23:49:06.725][tid:000011c4.00002e80][INFO]             Deleting profile on logoff
+[23:49:09.285][tid:000011c4.00002e80][INFO]             Profile removed for sid S-1-12-3-3045568707-1114791724-1607534977-1278994563
+[23:49:09.286][tid:000011c4.00003d5c][INFO]             UnloadProfile successful. Version: 3.25.822.19044. User: schunduru. SID: S-1-12-3-3045568707-1114791724-1607534977-1278994563. SessionId: 8
+[23:49:09.286][tid:000011c4.00003d5c][INFO]             unloadProfile time: 2559 milliseconds
+[23:49:09.286][tid:000011c4.00003d5c][INFO]           ===== End Session:  Unload profile: schunduru
+[23:49:09.286][tid:000011c4.00003d5c][INFO]            Session configuration wrote (DWORD): SOFTWARE\FSLogix\Profiles\Sessions\S-1-12-3-3045568707-1114791724-1607534977-1278994563\LogonStage = '6'(Logoff_Complete)
+[23:49:09.286][tid:000011c4.00003d5c][INFO]           ===== End Session: Logoff
+[23:53:25.219][tid:000011c4.000047d4][INFO]           ===== Begin Session: Unlock
+[23:53:25.221][tid:000011c4.000047d4][INFO]            User: S-1-5-21-2894739049-3207450150-858951669-500 (kvdadmin)
+[23:53:25.221][tid:000011c4.000047d4][INFO]            Configuration setting not found: SOFTWARE\FSLogix\Profiles\LogonSyncMutexTimeout.  Using default: 60000
+[23:53:25.221][tid:000011c4.000047d4][INFO]            Acquired unlock lock for user kvdadmin (SID=S-1-5-21-2894739049-3207450150-858951669-500) (Elapsed time: 0)
+[23:53:25.221][tid:000011c4.000047d4][INFO]            Session configuration read (REG_SZ): SOFTWARE\Policies\FSLogix\ODFC\Sessions\S-1-5-21-2894739049-3207450150-858951669-500\ActivityId = '7796130c-d0fa-403e-ad9b-6233ec0ec320'
+[23:53:25.221][tid:000011c4.000047d4][INFO]           ===== End Session: Unlock
