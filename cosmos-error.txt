@@ -1,0 +1,1001 @@
+Connected!
+2026-11-30T17:18:22.4038113Z     document = self.container.read_item(
+2026-11-30T17:18:22.403817Z                ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:18:22.4038214Z   File "/usr/lib/python3.12/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
+2026-11-30T17:18:22.4038261Z     return func(*args, **kwargs)
+2026-11-30T17:18:22.4038301Z            ^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:18:22.4038344Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/container.py", line 262, in read_item
+2026-11-30T17:18:22.4038401Z     return self.client_connection.ReadItem(document_link=doc_link, options=request_options, **kwargs)
+2026-11-30T17:18:22.4038445Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:18:22.4038487Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 1394, in ReadItem
+2026-11-30T17:18:22.4038532Z     return self.Read(path, "docs", document_id, None, options, **kwargs)
+2026-11-30T17:18:22.4038653Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:18:22.4038698Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2746, in Read
+2026-11-30T17:18:22.4038748Z     result, last_response_headers = self.__Get(path, request_params, headers, **kwargs)
+2026-11-30T17:18:22.4038793Z                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:18:22.4038838Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2808, in __Get
+2026-11-30T17:18:22.4038898Z     return synchronized_request.SynchronizedRequest(
+2026-11-30T17:18:22.4038944Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:18:22.4038989Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 214, in SynchronizedRequest
+2026-11-30T17:18:22.4039041Z     return _retry_utility.Execute(
+2026-11-30T17:18:22.4039096Z            ^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:18:22.4039142Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 97, in Execute
+2026-11-30T17:18:22.4039188Z     result = ExecuteFunction(function, global_endpoint_manager, *args, **kwargs)
+2026-11-30T17:18:22.4039231Z              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:18:22.4039275Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 199, in ExecuteFunction
+2026-11-30T17:18:22.4039332Z     return function(*args, **kwargs)
+2026-11-30T17:18:22.4039377Z            ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:18:22.4039423Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 148, in _Request
+2026-11-30T17:18:22.4039474Z     raise exceptions.CosmosResourceNotFoundError(message=data, response=response)
+2026-11-30T17:18:22.4039531Z azure.cosmos.exceptions.CosmosResourceNotFoundError: (NotFound) The read session is not available for the input session token.
+2026-11-30T17:18:22.403958Z ActivityId: 2c441cf2-19e6-4843-bd33-5aa9db7e5ea5, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:18:22.4039623Z Code: NotFound
+2026-11-30T17:18:22.4039674Z Message: The read session is not available for the input session token.
+2026-11-30T17:18:22.4039728Z ActivityId: 2c441cf2-19e6-4843-bd33-5aa9db7e5ea5, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:18:22.4039782Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:18:22.4039782Z","message":""}
+2026-11-30T17:18:22.4039839Z During handling of the above exception, another exception occurred:
+2026-11-30T17:18:22.4039887Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:18:22.4039887Z","message":""}
+2026-11-30T17:18:22.4039933Z Traceback (most recent call last):
+2026-11-30T17:18:22.4039981Z   File "/app/functions_settings.py", line 2066, in get_settings
+2026-11-30T17:18:22.4040037Z     settings_item = store.write(normalize_loaded_settings, defaults=default_settings)
+2026-11-30T17:18:22.4040094Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:18:22.4040138Z   File "/app/app_settings_store.py", line 113, in write
+2026-11-30T17:18:22.4040186Z     return self._write(transform, expected_etag=expected_etag, defaults=defaults)
+2026-11-30T17:18:22.4040231Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:18:22.404029Z   File "/app/app_settings_store.py", line 172, in _write
+2026-11-30T17:18:22.4040345Z     raise SettingsConflictError("Settings write ownership expired.")
+2026-11-30T17:18:22.4040405Z app_settings_store.SettingsConflictError: Settings write ownership expired.
+2026-11-30T17:18:22.4065053Z [2026-11-30 17:18:22,403] ERROR in app: Exception on /external/healthcheck [GET]
+2026-11-30T17:18:22.4065191Z Traceback (most recent call last):
+2026-11-30T17:18:22.4065267Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+2026-11-30T17:18:22.4065326Z     response = self.full_dispatch_request()
+2026-11-30T17:18:22.406537Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:18:22.4065418Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+2026-11-30T17:18:22.4065482Z     rv = self.handle_user_exception(e)
+2026-11-30T17:18:22.4065529Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:18:22.406558Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 915, in full_dispatch_request
+2026-11-30T17:18:22.4065634Z     rv = self.preprocess_request()
+2026-11-30T17:18:22.4066054Z          ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:18:22.4066127Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1291, in preprocess_request
+2026-11-30T17:18:22.4066183Z     rv = self.ensure_sync(before_func)()
+2026-11-30T17:18:22.406623Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:18:22.4066278Z   File "/app/app.py", line 343, in ensure_application_initialized
+2026-11-30T17:18:22.4066326Z     initialize_application()
+2026-11-30T17:18:22.4066389Z   File "/app/app.py", line 305, in initialize_application
+2026-11-30T17:18:22.4066431Z     redis_hostname = settings.get('redis_url', '').strip().split('.')[0]
+2026-11-30T17:18:22.4066478Z                      ^^^^^^^^^^^^
+2026-11-30T17:18:22.4066518Z AttributeError: 'NoneType' object has no attribute 'get'
+2026-11-30T17:18:22.4074187Z 169.254.129.7 - - [30/Nov/2026:17:18:22 +0000] "GET /external/healthcheck HTTP/1.1" 500 265 "-" "HealthCheck/1.0"
+2026-11-30T17:18:31.3569294Z Initializing application...
+2026-11-30T17:19:22.3976555Z [LOG] Error retrieving app settings. -- {'error': 'Settings write ownership expired.', 'use_cosmos': True}
+2026-11-30T17:19:22.3994634Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:19:22.3994774Z Traceback (most recent call last):
+2026-11-30T17:19:22.3994826Z   File "/app/functions_settings.py", line 2064, in get_settings
+2026-11-30T17:19:22.3994885Z     settings_item = store.read(use_cosmos=use_cosmos)
+2026-11-30T17:19:22.3994928Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.399498Z   File "/app/app_settings_store.py", line 101, in read
+2026-11-30T17:19:22.3995027Z     return self._read_cosmos(token)[0]
+2026-11-30T17:19:22.3995067Z            ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.3995113Z   File "/app/app_settings_store.py", line 60, in _read_cosmos
+2026-11-30T17:19:22.3995158Z     document = self.container.read_item(
+2026-11-30T17:19:22.3995209Z                ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.3995254Z   File "/usr/lib/python3.12/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
+2026-11-30T17:19:22.3995303Z     return func(*args, **kwargs)
+2026-11-30T17:19:22.3995342Z            ^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.3995383Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/container.py", line 262, in read_item
+2026-11-30T17:19:22.3995439Z     return self.client_connection.ReadItem(document_link=doc_link, options=request_options, **kwargs)
+2026-11-30T17:19:22.3995482Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.3995525Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 1394, in ReadItem
+2026-11-30T17:19:22.3995573Z     return self.Read(path, "docs", document_id, None, options, **kwargs)
+2026-11-30T17:19:22.3995627Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.3995671Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2746, in Read
+2026-11-30T17:19:22.3995722Z     result, last_response_headers = self.__Get(path, request_params, headers, **kwargs)
+2026-11-30T17:19:22.3995766Z                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.3995811Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2808, in __Get
+2026-11-30T17:19:22.3995869Z     return synchronized_request.SynchronizedRequest(
+2026-11-30T17:19:22.3995914Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.3995959Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 214, in SynchronizedRequest
+2026-11-30T17:19:22.3996003Z     return _retry_utility.Execute(
+2026-11-30T17:19:22.3996054Z            ^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.3996102Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 97, in Execute
+2026-11-30T17:19:22.3996149Z     result = ExecuteFunction(function, global_endpoint_manager, *args, **kwargs)
+2026-11-30T17:19:22.399619Z              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.3996235Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 199, in ExecuteFunction
+2026-11-30T17:19:22.3996288Z     return function(*args, **kwargs)
+2026-11-30T17:19:22.3996329Z            ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.3996371Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 148, in _Request
+2026-11-30T17:19:22.3996417Z     raise exceptions.CosmosResourceNotFoundError(message=data, response=response)
+2026-11-30T17:19:22.3996472Z azure.cosmos.exceptions.CosmosResourceNotFoundError: (NotFound) The read session is not available for the input session token.
+2026-11-30T17:19:22.3996519Z ActivityId: 790df25e-fe8b-4a14-ad44-f794a0df4020, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:19:22.3996558Z Code: NotFound
+2026-11-30T17:19:22.3996601Z Message: The read session is not available for the input session token.
+2026-11-30T17:19:22.3996647Z ActivityId: 790df25e-fe8b-4a14-ad44-f794a0df4020, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:19:22.3996697Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:19:22.3996697Z","message":""}
+2026-11-30T17:19:22.399674Z During handling of the above exception, another exception occurred:
+2026-11-30T17:19:22.3996778Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:19:22.3996778Z","message":""}
+2026-11-30T17:19:22.399682Z Traceback (most recent call last):
+2026-11-30T17:19:22.3996861Z   File "/app/functions_settings.py", line 2066, in get_settings
+2026-11-30T17:19:22.3996909Z     settings_item = store.write(normalize_loaded_settings, defaults=default_settings)
+2026-11-30T17:19:22.3996962Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.3997003Z   File "/app/app_settings_store.py", line 113, in write
+2026-11-30T17:19:22.3997049Z     return self._write(transform, expected_etag=expected_etag, defaults=defaults)
+2026-11-30T17:19:22.3997093Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.3997147Z   File "/app/app_settings_store.py", line 172, in _write
+2026-11-30T17:19:22.3997192Z     raise SettingsConflictError("Settings write ownership expired.")
+2026-11-30T17:19:22.3997238Z app_settings_store.SettingsConflictError: Settings write ownership expired.
+2026-11-30T17:19:22.4002833Z [2026-11-30 17:19:22,399] ERROR in app: Exception on /external/healthcheck [GET]
+2026-11-30T17:19:22.4002955Z Traceback (most recent call last):
+2026-11-30T17:19:22.4003029Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+2026-11-30T17:19:22.4003086Z     response = self.full_dispatch_request()
+2026-11-30T17:19:22.4003141Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.4003189Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+2026-11-30T17:19:22.4003255Z     rv = self.handle_user_exception(e)
+2026-11-30T17:19:22.4003302Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.4003348Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 915, in full_dispatch_request
+2026-11-30T17:19:22.4003644Z     rv = self.preprocess_request()
+2026-11-30T17:19:22.4003704Z          ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.4003769Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1291, in preprocess_request
+2026-11-30T17:19:22.4003819Z     rv = self.ensure_sync(before_func)()
+2026-11-30T17:19:22.4003861Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:19:22.4003906Z   File "/app/app.py", line 343, in ensure_application_initialized
+2026-11-30T17:19:22.4003955Z     initialize_application()
+2026-11-30T17:19:22.4004019Z   File "/app/app.py", line 305, in initialize_application
+2026-11-30T17:19:22.4004073Z     redis_hostname = settings.get('redis_url', '').strip().split('.')[0]
+2026-11-30T17:19:22.4004132Z                      ^^^^^^^^^^^^
+2026-11-30T17:19:22.4004183Z AttributeError: 'NoneType' object has no attribute 'get'
+2026-11-30T17:19:22.4009827Z 169.254.129.7 - - [30/Nov/2026:17:19:22 +0000] "GET /external/healthcheck HTTP/1.1" 500 265 "-" "HealthCheck/1.0"
+2026-11-30T17:19:31.3576167Z Initializing application...
+2026-11-30T17:20:12.2066822Z [LOG] Error retrieving app settings. -- {'error': 'Settings write ownership expired.', 'use_cosmos': True}
+2026-11-30T17:20:12.2086739Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:20:12.2086873Z Traceback (most recent call last):
+2026-11-30T17:20:12.2086929Z   File "/app/functions_settings.py", line 2064, in get_settings
+2026-11-30T17:20:12.2086994Z     settings_item = store.read(use_cosmos=use_cosmos)
+2026-11-30T17:20:12.2087037Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.2087095Z   File "/app/app_settings_store.py", line 101, in read
+2026-11-30T17:20:12.2087141Z     return self._read_cosmos(token)[0]
+2026-11-30T17:20:12.2087184Z            ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.2087225Z   File "/app/app_settings_store.py", line 60, in _read_cosmos
+2026-11-30T17:20:12.2087271Z     document = self.container.read_item(
+2026-11-30T17:20:12.208732Z                ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.2087364Z   File "/usr/lib/python3.12/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
+2026-11-30T17:20:12.2087413Z     return func(*args, **kwargs)
+2026-11-30T17:20:12.2087454Z            ^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.2087881Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/container.py", line 262, in read_item
+2026-11-30T17:20:12.2087961Z     return self.client_connection.ReadItem(document_link=doc_link, options=request_options, **kwargs)
+2026-11-30T17:20:12.2088009Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.2088055Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 1394, in ReadItem
+2026-11-30T17:20:12.2088103Z     return self.Read(path, "docs", document_id, None, options, **kwargs)
+2026-11-30T17:20:12.2088159Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.2088204Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2746, in Read
+2026-11-30T17:20:12.2088252Z     result, last_response_headers = self.__Get(path, request_params, headers, **kwargs)
+2026-11-30T17:20:12.2088295Z                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.208834Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2808, in __Get
+2026-11-30T17:20:12.2088392Z     return synchronized_request.SynchronizedRequest(
+2026-11-30T17:20:12.2088433Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.208848Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 214, in SynchronizedRequest
+2026-11-30T17:20:12.2088525Z     return _retry_utility.Execute(
+2026-11-30T17:20:12.2088574Z            ^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.208868Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 97, in Execute
+2026-11-30T17:20:12.2088729Z     result = ExecuteFunction(function, global_endpoint_manager, *args, **kwargs)
+2026-11-30T17:20:12.2088771Z              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.2088813Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 199, in ExecuteFunction
+2026-11-30T17:20:12.2088867Z     return function(*args, **kwargs)
+2026-11-30T17:20:12.2088909Z            ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.2088951Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 148, in _Request
+2026-11-30T17:20:12.2088996Z     raise exceptions.CosmosResourceNotFoundError(message=data, response=response)
+2026-11-30T17:20:12.2089048Z azure.cosmos.exceptions.CosmosResourceNotFoundError: (NotFound) The read session is not available for the input session token.
+2026-11-30T17:20:12.2089098Z ActivityId: 4752a653-25c0-4189-9243-116967886cd2, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:20:12.2089141Z Code: NotFound
+2026-11-30T17:20:12.2089184Z Message: The read session is not available for the input session token.
+2026-11-30T17:20:12.2089231Z ActivityId: 4752a653-25c0-4189-9243-116967886cd2, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:20:12.2089282Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:20:12.2089282Z","message":""}
+2026-11-30T17:20:12.2089329Z During handling of the above exception, another exception occurred:
+2026-11-30T17:20:12.2089373Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:20:12.2089373Z","message":""}
+2026-11-30T17:20:12.2089414Z Traceback (most recent call last):
+2026-11-30T17:20:12.2089459Z   File "/app/functions_settings.py", line 2066, in get_settings
+2026-11-30T17:20:12.2089511Z     settings_item = store.write(normalize_loaded_settings, defaults=default_settings)
+2026-11-30T17:20:12.2089567Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.208961Z   File "/app/app_settings_store.py", line 113, in write
+2026-11-30T17:20:12.208966Z     return self._write(transform, expected_etag=expected_etag, defaults=defaults)
+2026-11-30T17:20:12.2089707Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.2089766Z   File "/app/app_settings_store.py", line 172, in _write
+2026-11-30T17:20:12.2089815Z     raise SettingsConflictError("Settings write ownership expired.")
+2026-11-30T17:20:12.2089864Z app_settings_store.SettingsConflictError: Settings write ownership expired.
+2026-11-30T17:20:12.2097489Z [2026-11-30 17:20:12,209] ERROR in app: Exception on /external/healthcheck [GET]
+2026-11-30T17:20:12.2097741Z Traceback (most recent call last):
+2026-11-30T17:20:12.2097825Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+2026-11-30T17:20:12.2097889Z     response = self.full_dispatch_request()
+2026-11-30T17:20:12.2097938Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.2097989Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+2026-11-30T17:20:12.2098056Z     rv = self.handle_user_exception(e)
+2026-11-30T17:20:12.2098102Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.2098153Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 915, in full_dispatch_request
+2026-11-30T17:20:12.2098206Z     rv = self.preprocess_request()
+2026-11-30T17:20:12.2098254Z          ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.2098317Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1291, in preprocess_request
+2026-11-30T17:20:12.209837Z     rv = self.ensure_sync(before_func)()
+2026-11-30T17:20:12.2098416Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:12.2098832Z   File "/app/app.py", line 343, in ensure_application_initialized
+2026-11-30T17:20:12.2098891Z     initialize_application()
+2026-11-30T17:20:12.2098964Z   File "/app/app.py", line 305, in initialize_application
+2026-11-30T17:20:12.2099021Z     redis_hostname = settings.get('redis_url', '').strip().split('.')[0]
+2026-11-30T17:20:12.2099075Z                      ^^^^^^^^^^^^
+2026-11-30T17:20:12.2099201Z AttributeError: 'NoneType' object has no attribute 'get'
+2026-11-30T17:20:12.2103719Z Initializing application...
+2026-11-30T17:20:12.216365Z 169.254.129.7 - - [30/Nov/2026:17:20:12 +0000] "GET /external/healthcheck HTTP/1.1" 500 265 "-" "HealthCheck/1.0"
+2026-11-30T17:20:53.1363898Z [LOG] Error retrieving app settings. -- {'error': 'Settings write ownership expired.', 'use_cosmos': True}
+2026-11-30T17:20:53.1392646Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:20:53.1392926Z Traceback (most recent call last):
+2026-11-30T17:20:53.1392991Z   File "/app/functions_settings.py", line 2064, in get_settings
+2026-11-30T17:20:53.1393937Z     settings_item = store.read(use_cosmos=use_cosmos)
+2026-11-30T17:20:53.1394003Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1394066Z   File "/app/app_settings_store.py", line 101, in read
+2026-11-30T17:20:53.1394112Z     return self._read_cosmos(token)[0]
+2026-11-30T17:20:53.1394154Z            ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1394199Z   File "/app/app_settings_store.py", line 60, in _read_cosmos
+2026-11-30T17:20:53.1394247Z     document = self.container.read_item(
+2026-11-30T17:20:53.1394298Z                ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1394346Z   File "/usr/lib/python3.12/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
+2026-11-30T17:20:53.1394397Z     return func(*args, **kwargs)
+2026-11-30T17:20:53.1394441Z            ^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1394486Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/container.py", line 262, in read_item
+2026-11-30T17:20:53.1394545Z     return self.client_connection.ReadItem(document_link=doc_link, options=request_options, **kwargs)
+2026-11-30T17:20:53.1394594Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1394637Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 1394, in ReadItem
+2026-11-30T17:20:53.1394686Z     return self.Read(path, "docs", document_id, None, options, **kwargs)
+2026-11-30T17:20:53.1394742Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1394789Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2746, in Read
+2026-11-30T17:20:53.1394836Z     result, last_response_headers = self.__Get(path, request_params, headers, **kwargs)
+2026-11-30T17:20:53.139488Z                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1394923Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2808, in __Get
+2026-11-30T17:20:53.1394976Z     return synchronized_request.SynchronizedRequest(
+2026-11-30T17:20:53.1395017Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1395063Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 214, in SynchronizedRequest
+2026-11-30T17:20:53.1395106Z     return _retry_utility.Execute(
+2026-11-30T17:20:53.1395153Z            ^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1395196Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 97, in Execute
+2026-11-30T17:20:53.1395241Z     result = ExecuteFunction(function, global_endpoint_manager, *args, **kwargs)
+2026-11-30T17:20:53.1395284Z              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1395327Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 199, in ExecuteFunction
+2026-11-30T17:20:53.1395381Z     return function(*args, **kwargs)
+2026-11-30T17:20:53.1395421Z            ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1395464Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 148, in _Request
+2026-11-30T17:20:53.139551Z     raise exceptions.CosmosResourceNotFoundError(message=data, response=response)
+2026-11-30T17:20:53.1395563Z azure.cosmos.exceptions.CosmosResourceNotFoundError: (NotFound) The read session is not available for the input session token.
+2026-11-30T17:20:53.139561Z ActivityId: 8e4bd767-7031-4725-ae4b-8dc3806d8e07, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:20:53.1395651Z Code: NotFound
+2026-11-30T17:20:53.1395694Z Message: The read session is not available for the input session token.
+2026-11-30T17:20:53.1395743Z ActivityId: 8e4bd767-7031-4725-ae4b-8dc3806d8e07, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:20:53.1395793Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:20:53.1395793Z","message":""}
+2026-11-30T17:20:53.1395839Z During handling of the above exception, another exception occurred:
+2026-11-30T17:20:53.1395884Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:20:53.1395884Z","message":""}
+2026-11-30T17:20:53.1395927Z Traceback (most recent call last):
+2026-11-30T17:20:53.1395971Z   File "/app/functions_settings.py", line 2066, in get_settings
+2026-11-30T17:20:53.1396022Z     settings_item = store.write(normalize_loaded_settings, defaults=default_settings)
+2026-11-30T17:20:53.1396077Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1396121Z   File "/app/app_settings_store.py", line 113, in write
+2026-11-30T17:20:53.1396172Z     return self._write(transform, expected_etag=expected_etag, defaults=defaults)
+2026-11-30T17:20:53.1396216Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1396272Z   File "/app/app_settings_store.py", line 172, in _write
+2026-11-30T17:20:53.1396324Z     raise SettingsConflictError("Settings write ownership expired.")
+2026-11-30T17:20:53.1396376Z app_settings_store.SettingsConflictError: Settings write ownership expired.
+2026-11-30T17:20:53.1415242Z [2026-11-30 17:20:53,139] ERROR in app: Exception on / [GET]
+2026-11-30T17:20:53.1415502Z Traceback (most recent call last):
+2026-11-30T17:20:53.1415575Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+2026-11-30T17:20:53.1415632Z     response = self.full_dispatch_request()
+2026-11-30T17:20:53.1415681Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1417302Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+2026-11-30T17:20:53.1417381Z     rv = self.handle_user_exception(e)
+2026-11-30T17:20:53.1417434Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1417484Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 915, in full_dispatch_request
+2026-11-30T17:20:53.1417537Z     rv = self.preprocess_request()
+2026-11-30T17:20:53.1417585Z          ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1417644Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1291, in preprocess_request
+2026-11-30T17:20:53.1417699Z     rv = self.ensure_sync(before_func)()
+2026-11-30T17:20:53.1417747Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:20:53.1417794Z   File "/app/app.py", line 343, in ensure_application_initialized
+2026-11-30T17:20:53.1417842Z     initialize_application()
+2026-11-30T17:20:53.1417902Z   File "/app/app.py", line 305, in initialize_application
+2026-11-30T17:20:53.1417954Z     redis_hostname = settings.get('redis_url', '').strip().split('.')[0]
+2026-11-30T17:20:53.1418008Z                      ^^^^^^^^^^^^
+2026-11-30T17:20:53.1418056Z AttributeError: 'NoneType' object has no attribute 'get'
+2026-11-30T17:20:53.1445955Z Initializing application...
+2026-11-30T17:20:53.1506937Z 169.254.129.7 - - [30/Nov/2026:17:20:53 +0000] "GET / HTTP/1.1" 500 265 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+2026-11-30T17:21:33.9797558Z [LOG] Error retrieving app settings. -- {'error': 'Settings write ownership expired.', 'use_cosmos': True}
+2026-11-30T17:21:33.9819979Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:21:33.9820169Z Traceback (most recent call last):
+2026-11-30T17:21:33.9820224Z   File "/app/functions_settings.py", line 2064, in get_settings
+2026-11-30T17:21:33.9820288Z     settings_item = store.read(use_cosmos=use_cosmos)
+2026-11-30T17:21:33.9820333Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.9820375Z   File "/app/app_settings_store.py", line 101, in read
+2026-11-30T17:21:33.982043Z     return self._read_cosmos(token)[0]
+2026-11-30T17:21:33.9820473Z            ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.9820517Z   File "/app/app_settings_store.py", line 60, in _read_cosmos
+2026-11-30T17:21:33.9820561Z     document = self.container.read_item(
+2026-11-30T17:21:33.9820604Z                ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.9820659Z   File "/usr/lib/python3.12/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
+2026-11-30T17:21:33.9821047Z     return func(*args, **kwargs)
+2026-11-30T17:21:33.9821118Z            ^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.9821167Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/container.py", line 262, in read_item
+2026-11-30T17:21:33.9821236Z     return self.client_connection.ReadItem(document_link=doc_link, options=request_options, **kwargs)
+2026-11-30T17:21:33.9821283Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.9821329Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 1394, in ReadItem
+2026-11-30T17:21:33.9821379Z     return self.Read(path, "docs", document_id, None, options, **kwargs)
+2026-11-30T17:21:33.9821424Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.9821479Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2746, in Read
+2026-11-30T17:21:33.9821525Z     result, last_response_headers = self.__Get(path, request_params, headers, **kwargs)
+2026-11-30T17:21:33.9821567Z                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.982161Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2808, in __Get
+2026-11-30T17:21:33.9821664Z     return synchronized_request.SynchronizedRequest(
+2026-11-30T17:21:33.9821705Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.9821748Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 214, in SynchronizedRequest
+2026-11-30T17:21:33.9821792Z     return _retry_utility.Execute(
+2026-11-30T17:21:33.9821832Z            ^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.9821884Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 97, in Execute
+2026-11-30T17:21:33.982193Z     result = ExecuteFunction(function, global_endpoint_manager, *args, **kwargs)
+2026-11-30T17:21:33.9822035Z              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.9822077Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 199, in ExecuteFunction
+2026-11-30T17:21:33.9822131Z     return function(*args, **kwargs)
+2026-11-30T17:21:33.9822174Z            ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.982222Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 148, in _Request
+2026-11-30T17:21:33.9822267Z     raise exceptions.CosmosResourceNotFoundError(message=data, response=response)
+2026-11-30T17:21:33.9822316Z azure.cosmos.exceptions.CosmosResourceNotFoundError: (NotFound) The read session is not available for the input session token.
+2026-11-30T17:21:33.9822375Z ActivityId: 01acc775-32ca-4c50-a3f0-ba05e79a627c, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:21:33.9822417Z Code: NotFound
+2026-11-30T17:21:33.9822464Z Message: The read session is not available for the input session token.
+2026-11-30T17:21:33.9822513Z ActivityId: 01acc775-32ca-4c50-a3f0-ba05e79a627c, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:21:33.9822561Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:21:33.9822561Z","message":""}
+2026-11-30T17:21:33.9822609Z During handling of the above exception, another exception occurred:
+2026-11-30T17:21:33.982265Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:21:33.982265Z","message":""}
+2026-11-30T17:21:33.9822691Z Traceback (most recent call last):
+2026-11-30T17:21:33.9822737Z   File "/app/functions_settings.py", line 2066, in get_settings
+2026-11-30T17:21:33.9822789Z     settings_item = store.write(normalize_loaded_settings, defaults=default_settings)
+2026-11-30T17:21:33.982285Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.9822893Z   File "/app/app_settings_store.py", line 113, in write
+2026-11-30T17:21:33.9822943Z     return self._write(transform, expected_etag=expected_etag, defaults=defaults)
+2026-11-30T17:21:33.9822993Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.9823054Z   File "/app/app_settings_store.py", line 172, in _write
+2026-11-30T17:21:33.9823106Z     raise SettingsConflictError("Settings write ownership expired.")
+2026-11-30T17:21:33.982316Z app_settings_store.SettingsConflictError: Settings write ownership expired.
+2026-11-30T17:21:33.9829181Z [2026-11-30 17:21:33,982] ERROR in app: Exception on /external/healthcheck [GET]
+2026-11-30T17:21:33.9829313Z Traceback (most recent call last):
+2026-11-30T17:21:33.9829393Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+2026-11-30T17:21:33.9829454Z     response = self.full_dispatch_request()
+2026-11-30T17:21:33.9829504Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.9829556Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+2026-11-30T17:21:33.982961Z     rv = self.handle_user_exception(e)
+2026-11-30T17:21:33.9829669Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.9829721Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 915, in full_dispatch_request
+2026-11-30T17:21:33.9830011Z     rv = self.preprocess_request()
+2026-11-30T17:21:33.9830058Z          ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.9830105Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1291, in preprocess_request
+2026-11-30T17:21:33.9830172Z     rv = self.ensure_sync(before_func)()
+2026-11-30T17:21:33.9831011Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:21:33.9831101Z   File "/app/app.py", line 343, in ensure_application_initialized
+2026-11-30T17:21:33.9831156Z     initialize_application()
+2026-11-30T17:21:33.9831223Z   File "/app/app.py", line 305, in initialize_application
+2026-11-30T17:21:33.9831279Z     redis_hostname = settings.get('redis_url', '').strip().split('.')[0]
+2026-11-30T17:21:33.9831339Z                      ^^^^^^^^^^^^
+2026-11-30T17:21:33.9831396Z AttributeError: 'NoneType' object has no attribute 'get'
+2026-11-30T17:21:33.983605Z Initializing application...
+2026-11-30T17:21:33.9875277Z 169.254.129.7 - - [30/Nov/2026:17:21:33 +0000] "GET /external/healthcheck HTTP/1.1" 500 265 "-" "HealthCheck/1.0"
+2026-11-30T17:22:14.8212519Z [LOG] Error retrieving app settings. -- {'error': 'Settings write ownership expired.', 'use_cosmos': True}
+2026-11-30T17:22:14.8233067Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:22:14.8233201Z Traceback (most recent call last):
+2026-11-30T17:22:14.8233253Z   File "/app/functions_settings.py", line 2064, in get_settings
+2026-11-30T17:22:14.8233315Z     settings_item = store.read(use_cosmos=use_cosmos)
+2026-11-30T17:22:14.823336Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8233416Z   File "/app/app_settings_store.py", line 101, in read
+2026-11-30T17:22:14.8233464Z     return self._read_cosmos(token)[0]
+2026-11-30T17:22:14.8233505Z            ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8233549Z   File "/app/app_settings_store.py", line 60, in _read_cosmos
+2026-11-30T17:22:14.8233595Z     document = self.container.read_item(
+2026-11-30T17:22:14.8233729Z                ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8233778Z   File "/usr/lib/python3.12/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
+2026-11-30T17:22:14.823383Z     return func(*args, **kwargs)
+2026-11-30T17:22:14.8233874Z            ^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8233919Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/container.py", line 262, in read_item
+2026-11-30T17:22:14.8233976Z     return self.client_connection.ReadItem(document_link=doc_link, options=request_options, **kwargs)
+2026-11-30T17:22:14.8234021Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8234067Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 1394, in ReadItem
+2026-11-30T17:22:14.8234113Z     return self.Read(path, "docs", document_id, None, options, **kwargs)
+2026-11-30T17:22:14.8234167Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.823421Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2746, in Read
+2026-11-30T17:22:14.8234256Z     result, last_response_headers = self.__Get(path, request_params, headers, **kwargs)
+2026-11-30T17:22:14.8234298Z                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8234341Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2808, in __Get
+2026-11-30T17:22:14.8234394Z     return synchronized_request.SynchronizedRequest(
+2026-11-30T17:22:14.8234435Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8234477Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 214, in SynchronizedRequest
+2026-11-30T17:22:14.8234521Z     return _retry_utility.Execute(
+2026-11-30T17:22:14.8234569Z            ^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8234612Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 97, in Execute
+2026-11-30T17:22:14.8234658Z     result = ExecuteFunction(function, global_endpoint_manager, *args, **kwargs)
+2026-11-30T17:22:14.8234699Z              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8234739Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 199, in ExecuteFunction
+2026-11-30T17:22:14.8234793Z     return function(*args, **kwargs)
+2026-11-30T17:22:14.8234832Z            ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8234874Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 148, in _Request
+2026-11-30T17:22:14.823492Z     raise exceptions.CosmosResourceNotFoundError(message=data, response=response)
+2026-11-30T17:22:14.8234971Z azure.cosmos.exceptions.CosmosResourceNotFoundError: (NotFound) The read session is not available for the input session token.
+2026-11-30T17:22:14.8235021Z ActivityId: d393137e-a1b4-46aa-b6d7-b503f7de9650, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:22:14.823506Z Code: NotFound
+2026-11-30T17:22:14.8235104Z Message: The read session is not available for the input session token.
+2026-11-30T17:22:14.8235152Z ActivityId: d393137e-a1b4-46aa-b6d7-b503f7de9650, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:22:14.8235207Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:22:14.8235207Z","message":""}
+2026-11-30T17:22:14.8236945Z During handling of the above exception, another exception occurred:
+2026-11-30T17:22:14.8237016Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:22:14.8237016Z","message":""}
+2026-11-30T17:22:14.8237062Z Traceback (most recent call last):
+2026-11-30T17:22:14.8237108Z   File "/app/functions_settings.py", line 2066, in get_settings
+2026-11-30T17:22:14.8237183Z     settings_item = store.write(normalize_loaded_settings, defaults=default_settings)
+2026-11-30T17:22:14.8237239Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8237286Z   File "/app/app_settings_store.py", line 113, in write
+2026-11-30T17:22:14.8237335Z     return self._write(transform, expected_etag=expected_etag, defaults=defaults)
+2026-11-30T17:22:14.823738Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8237437Z   File "/app/app_settings_store.py", line 172, in _write
+2026-11-30T17:22:14.8237486Z     raise SettingsConflictError("Settings write ownership expired.")
+2026-11-30T17:22:14.8237535Z app_settings_store.SettingsConflictError: Settings write ownership expired.
+2026-11-30T17:22:14.8243372Z [2026-11-30 17:22:14,823] ERROR in app: Exception on /external/healthcheck [GET]
+2026-11-30T17:22:14.8243496Z Traceback (most recent call last):
+2026-11-30T17:22:14.8243576Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+2026-11-30T17:22:14.8243634Z     response = self.full_dispatch_request()
+2026-11-30T17:22:14.8243682Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8243733Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+2026-11-30T17:22:14.8243798Z     rv = self.handle_user_exception(e)
+2026-11-30T17:22:14.8243848Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8244976Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 915, in full_dispatch_request
+2026-11-30T17:22:14.8245044Z     rv = self.preprocess_request()
+2026-11-30T17:22:14.8245094Z          ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8245164Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1291, in preprocess_request
+2026-11-30T17:22:14.8245217Z     rv = self.ensure_sync(before_func)()
+2026-11-30T17:22:14.8245269Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:14.8245318Z   File "/app/app.py", line 343, in ensure_application_initialized
+2026-11-30T17:22:14.824537Z     initialize_application()
+2026-11-30T17:22:14.824543Z   File "/app/app.py", line 305, in initialize_application
+2026-11-30T17:22:14.8245481Z     redis_hostname = settings.get('redis_url', '').strip().split('.')[0]
+2026-11-30T17:22:14.8245531Z                      ^^^^^^^^^^^^
+2026-11-30T17:22:14.8245579Z AttributeError: 'NoneType' object has no attribute 'get'
+2026-11-30T17:22:14.8250396Z Initializing application...169.254.129.7 - - [30/Nov/2026:17:22:14 +0000] "GET /external/healthcheck HTTP/1.1" 500 265 "-" "HealthCheck/1.0"
+2026-11-30T17:22:14.8275957Z {"level":"INFO","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:22:14.8275957Z","message":""}
+2026-11-30T17:22:55.6734221Z [LOG] Error retrieving app settings. -- {'error': 'Settings write ownership expired.', 'use_cosmos': True}
+2026-11-30T17:22:55.6752986Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:22:55.6753149Z Traceback (most recent call last):
+2026-11-30T17:22:55.6753209Z   File "/app/functions_settings.py", line 2064, in get_settings
+2026-11-30T17:22:55.6753271Z     settings_item = store.read(use_cosmos=use_cosmos)
+2026-11-30T17:22:55.6753317Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6753376Z   File "/app/app_settings_store.py", line 101, in read
+2026-11-30T17:22:55.6753425Z     return self._read_cosmos(token)[0]
+2026-11-30T17:22:55.675347Z            ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6753521Z   File "/app/app_settings_store.py", line 60, in _read_cosmos
+2026-11-30T17:22:55.6753577Z     document = self.container.read_item(
+2026-11-30T17:22:55.6753638Z                ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6753684Z   File "/usr/lib/python3.12/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
+2026-11-30T17:22:55.6753734Z     return func(*args, **kwargs)
+2026-11-30T17:22:55.6753775Z            ^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6753824Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/container.py", line 262, in read_item
+2026-11-30T17:22:55.6753882Z     return self.client_connection.ReadItem(document_link=doc_link, options=request_options, **kwargs)
+2026-11-30T17:22:55.6753925Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6753968Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 1394, in ReadItem
+2026-11-30T17:22:55.6754013Z     return self.Read(path, "docs", document_id, None, options, **kwargs)
+2026-11-30T17:22:55.6754064Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6754108Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2746, in Read
+2026-11-30T17:22:55.6754154Z     result, last_response_headers = self.__Get(path, request_params, headers, **kwargs)
+2026-11-30T17:22:55.6754197Z                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6754241Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2808, in __Get
+2026-11-30T17:22:55.6754295Z     return synchronized_request.SynchronizedRequest(
+2026-11-30T17:22:55.6754335Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.675438Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 214, in SynchronizedRequest
+2026-11-30T17:22:55.6754423Z     return _retry_utility.Execute(
+2026-11-30T17:22:55.6754473Z            ^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6754516Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 97, in Execute
+2026-11-30T17:22:55.6754562Z     result = ExecuteFunction(function, global_endpoint_manager, *args, **kwargs)
+2026-11-30T17:22:55.6754605Z              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6754647Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 199, in ExecuteFunction
+2026-11-30T17:22:55.6754701Z     return function(*args, **kwargs)
+2026-11-30T17:22:55.675474Z            ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6754783Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 148, in _Request
+2026-11-30T17:22:55.675483Z     raise exceptions.CosmosResourceNotFoundError(message=data, response=response)
+2026-11-30T17:22:55.6754885Z azure.cosmos.exceptions.CosmosResourceNotFoundError: (NotFound) The read session is not available for the input session token.
+2026-11-30T17:22:55.6754934Z ActivityId: 4f5d602a-2fd0-41f4-9564-88da559794b2, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:22:55.6754975Z Code: NotFound
+2026-11-30T17:22:55.6755018Z Message: The read session is not available for the input session token.
+2026-11-30T17:22:55.6755065Z ActivityId: 4f5d602a-2fd0-41f4-9564-88da559794b2, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:22:55.6755118Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:22:55.6755118Z","message":""}
+2026-11-30T17:22:55.6755162Z During handling of the above exception, another exception occurred:
+2026-11-30T17:22:55.6755201Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:22:55.6755201Z","message":""}
+2026-11-30T17:22:55.675524Z Traceback (most recent call last):
+2026-11-30T17:22:55.6755283Z   File "/app/functions_settings.py", line 2066, in get_settings
+2026-11-30T17:22:55.675533Z     settings_item = store.write(normalize_loaded_settings, defaults=default_settings)
+2026-11-30T17:22:55.6755384Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6755425Z   File "/app/app_settings_store.py", line 113, in write
+2026-11-30T17:22:55.6755469Z     return self._write(transform, expected_etag=expected_etag, defaults=defaults)
+2026-11-30T17:22:55.6755512Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6755561Z   File "/app/app_settings_store.py", line 172, in _write
+2026-11-30T17:22:55.6755604Z     raise SettingsConflictError("Settings write ownership expired.")
+2026-11-30T17:22:55.6755648Z app_settings_store.SettingsConflictError: Settings write ownership expired.
+2026-11-30T17:22:55.6760025Z Initializing application...
+2026-11-30T17:22:55.676417Z [2026-11-30 17:22:55,675] ERROR in app: Exception on / [GET]
+2026-11-30T17:22:55.6764296Z Traceback (most recent call last):
+2026-11-30T17:22:55.6764373Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+2026-11-30T17:22:55.6764428Z     response = self.full_dispatch_request()
+2026-11-30T17:22:55.6764475Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6764524Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+2026-11-30T17:22:55.676459Z     rv = self.handle_user_exception(e)
+2026-11-30T17:22:55.676464Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6764812Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 915, in full_dispatch_request
+2026-11-30T17:22:55.6764863Z     rv = self.preprocess_request()
+2026-11-30T17:22:55.676491Z          ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6764969Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1291, in preprocess_request
+2026-11-30T17:22:55.6765021Z     rv = self.ensure_sync(before_func)()
+2026-11-30T17:22:55.6765066Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:22:55.6765114Z   File "/app/app.py", line 343, in ensure_application_initialized
+2026-11-30T17:22:55.6765166Z     initialize_application()
+2026-11-30T17:22:55.6765225Z   File "/app/app.py", line 305, in initialize_application
+2026-11-30T17:22:55.6765277Z     redis_hostname = settings.get('redis_url', '').strip().split('.')[0]
+2026-11-30T17:22:55.6765333Z                      ^^^^^^^^^^^^
+2026-11-30T17:22:55.6765383Z AttributeError: 'NoneType' object has no attribute 'get'
+2026-11-30T17:22:55.6811546Z 169.254.129.7 - - [30/Nov/2026:17:22:55 +0000] "GET / HTTP/1.1" 500 265 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+2026-11-30T17:23:26.3932106Z [2026-11-30 17:23:26 +0000] [1] [INFO] Starting gunicorn 25.0.3
+2026-11-30T17:23:26.3941402Z [2026-11-30 17:23:26 +0000] [1] [INFO] Listening at: http://0.0.0.0:5000 (1)
+2026-11-30T17:23:26.3941981Z [2026-11-30 17:23:26 +0000] [1] [INFO] Using worker: gthread
+2026-11-30T17:23:26.399006Z [2026-11-30 17:23:26 +0000] [7] [INFO] Booting worker with pid: 7
+2026-11-30T17:23:26.5003788Z [2026-11-30 17:23:26 +0000] [8] [INFO] Booting worker with pid: 8
+2026-11-30T17:23:36.5200137Z [LOG] Error retrieving app settings. -- {'error': 'Settings write ownership expired.', 'use_cosmos': True}
+2026-11-30T17:23:36.5267927Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:23:36.5268275Z Traceback (most recent call last):
+2026-11-30T17:23:36.5268342Z   File "/app/functions_settings.py", line 2064, in get_settings
+2026-11-30T17:23:36.5268417Z     settings_item = store.read(use_cosmos=use_cosmos)
+2026-11-30T17:23:36.5268469Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.5268535Z   File "/app/app_settings_store.py", line 101, in read
+2026-11-30T17:23:36.5268597Z     return self._read_cosmos(token)[0]
+2026-11-30T17:23:36.5268646Z            ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.5268695Z   File "/app/app_settings_store.py", line 60, in _read_cosmos
+2026-11-30T17:23:36.526874Z     document = self.container.read_item(
+2026-11-30T17:23:36.5268791Z                ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.5268836Z   File "/usr/lib/python3.12/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
+2026-11-30T17:23:36.5268887Z     return func(*args, **kwargs)
+2026-11-30T17:23:36.526893Z            ^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.5268974Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/container.py", line 262, in read_item
+2026-11-30T17:23:36.5269038Z     return self.client_connection.ReadItem(document_link=doc_link, options=request_options, **kwargs)
+2026-11-30T17:23:36.5269169Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.5269227Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 1394, in ReadItem
+2026-11-30T17:23:36.5269284Z     return self.Read(path, "docs", document_id, None, options, **kwargs)
+2026-11-30T17:23:36.5269351Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.5269407Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2746, in Read
+2026-11-30T17:23:36.526946Z     result, last_response_headers = self.__Get(path, request_params, headers, **kwargs)
+2026-11-30T17:23:36.526951Z                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.5269561Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2808, in __Get
+2026-11-30T17:23:36.5269632Z     return synchronized_request.SynchronizedRequest(
+2026-11-30T17:23:36.5269684Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.5269736Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 214, in SynchronizedRequest
+2026-11-30T17:23:36.526979Z     return _retry_utility.Execute(
+2026-11-30T17:23:36.5269848Z            ^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.5269902Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 97, in Execute
+2026-11-30T17:23:36.5269958Z     result = ExecuteFunction(function, global_endpoint_manager, *args, **kwargs)
+2026-11-30T17:23:36.5270009Z              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.5270061Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 199, in ExecuteFunction
+2026-11-30T17:23:36.5270128Z     return function(*args, **kwargs)
+2026-11-30T17:23:36.5270179Z            ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.527023Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 148, in _Request
+2026-11-30T17:23:36.5270282Z     raise exceptions.CosmosResourceNotFoundError(message=data, response=response)
+2026-11-30T17:23:36.5270347Z azure.cosmos.exceptions.CosmosResourceNotFoundError: (NotFound) The read session is not available for the input session token.
+2026-11-30T17:23:36.5270406Z ActivityId: efa8e5e9-5813-47bd-81f2-bac3784757cf, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:23:36.5270453Z Code: NotFound
+2026-11-30T17:23:36.5270508Z Message: The read session is not available for the input session token.
+2026-11-30T17:23:36.527056Z ActivityId: efa8e5e9-5813-47bd-81f2-bac3784757cf, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:23:36.5270617Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:23:36.5270617Z","message":""}
+2026-11-30T17:23:36.5270676Z During handling of the above exception, another exception occurred:
+2026-11-30T17:23:36.5270726Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:23:36.5270726Z","message":""}
+2026-11-30T17:23:36.5270776Z Traceback (most recent call last):
+2026-11-30T17:23:36.5270825Z   File "/app/functions_settings.py", line 2066, in get_settings
+2026-11-30T17:23:36.5270879Z     settings_item = store.write(normalize_loaded_settings, defaults=default_settings)
+2026-11-30T17:23:36.5270947Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.5270995Z   File "/app/app_settings_store.py", line 113, in write
+2026-11-30T17:23:36.5271053Z     return self._write(transform, expected_etag=expected_etag, defaults=defaults)
+2026-11-30T17:23:36.5271103Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.5271166Z   File "/app/app_settings_store.py", line 172, in _write
+2026-11-30T17:23:36.5271217Z     raise SettingsConflictError("Settings write ownership expired.")
+2026-11-30T17:23:36.527127Z app_settings_store.SettingsConflictError: Settings write ownership expired.
+2026-11-30T17:23:36.5341918Z [2026-11-30 17:23:36,528] ERROR in app: Exception on /external/healthcheck [GET]
+2026-11-30T17:23:36.5342198Z Traceback (most recent call last):
+2026-11-30T17:23:36.5342291Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+2026-11-30T17:23:36.5342356Z     response = self.full_dispatch_request()
+2026-11-30T17:23:36.5342406Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.5342459Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+2026-11-30T17:23:36.5342526Z     rv = self.handle_user_exception(e)
+2026-11-30T17:23:36.5342573Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.5342623Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 915, in full_dispatch_request
+2026-11-30T17:23:36.5342676Z     rv = self.preprocess_request()
+2026-11-30T17:23:36.5342726Z          ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.534279Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1291, in preprocess_request
+2026-11-30T17:23:36.5342843Z     rv = self.ensure_sync(before_func)()
+2026-11-30T17:23:36.5342891Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:23:36.5342942Z   File "/app/app.py", line 343, in ensure_application_initialized
+2026-11-30T17:23:36.5342994Z     initialize_application()
+2026-11-30T17:23:36.5343056Z   File "/app/app.py", line 305, in initialize_application
+2026-11-30T17:23:36.5343108Z     redis_hostname = settings.get('redis_url', '').strip().split('.')[0]
+2026-11-30T17:23:36.5343167Z                      ^^^^^^^^^^^^
+2026-11-30T17:23:36.5343216Z AttributeError: 'NoneType' object has no attribute 'get'
+2026-11-30T17:23:36.5368534Z Initializing application...
+2026-11-30T17:23:36.5412828Z 169.254.129.7 - - [30/Nov/2026:17:23:36 +0000] "GET /external/healthcheck HTTP/1.1" 500 265 "-" "HealthCheck/1.0"
+2026-11-30T17:23:36.8156119Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'embed', 'plugin_name': 'EmbeddingModelPlugin'}
+2026-11-30T17:23:36.8161369Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'embed', 'plugin_name': 'EmbeddingModelPlugin'}
+2026-11-30T17:23:38.3608054Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'search_documents', 'plugin_name': 'DocumentSearchPlugin'}
+2026-11-30T17:23:38.3620136Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'retrieve_document_chunks', 'plugin_name': 'DocumentSearchPlugin'}
+2026-11-30T17:23:38.3622528Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'search_documents', 'plugin_name': 'DocumentSearchPlugin'}
+2026-11-30T17:23:38.3631616Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'summarize_document', 'plugin_name': 'DocumentSearchPlugin'}[LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'retrieve_document_chunks', 'plugin_name': 'DocumentSearchPlugin'}
+2026-11-30T17:23:38.3632044Z {"level":"INFO","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:23:38.3632044Z","message":""}
+2026-11-30T17:23:38.3655003Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'summarize_document', 'plugin_name': 'DocumentSearchPlugin'}
+2026-11-30T17:23:38.3788146Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'describe_available_chart_types', 'plugin_name': 'ChartPlugin'}
+2026-11-30T17:23:38.3793064Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'create_chart', 'plugin_name': 'ChartPlugin'}
+2026-11-30T17:23:38.3803182Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'describe_available_chart_types', 'plugin_name': 'ChartPlugin'}
+2026-11-30T17:23:38.3808711Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'create_chart', 'plugin_name': 'ChartPlugin'}
+2026-11-30T17:23:38.4464253Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_tabular_files', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4472597Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'describe_tabular_file', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4494871Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'lookup_value', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.451358Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_distinct_values', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4528593Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'count_rows', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4538623Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'aggregate_column', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.455653Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'filter_rows', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4571231Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'search_rows', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4583875Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'query_tabular_data', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4596774Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'filter_rows_by_related_values', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4610253Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'count_rows_by_related_values', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.462453Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'group_by_aggregate', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4636662Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_tabular_files', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4643724Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'group_by_datetime_component', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4660028Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'describe_tabular_file', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4679511Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'lookup_value', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4704317Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_distinct_values', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4721981Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'count_rows', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4735966Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'aggregate_column', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4749158Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'filter_rows', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4774348Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'search_rows', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4774664Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'query_tabular_data', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4790866Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'filter_rows_by_related_values', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4809766Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'count_rows_by_related_values', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4826004Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'group_by_aggregate', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.4842327Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'group_by_datetime_component', 'plugin_name': 'TabularProcessingPlugin'}
+2026-11-30T17:23:38.8948124Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_value', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.8955607Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_values', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.8962036Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'key_exists', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.8967043Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'scan_prefix', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.8972186Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'scan_range', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.8979227Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_column_families', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.8982883Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_database_stats', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.8986419Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'put_value', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.8991339Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'delete_value', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.8996514Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'write_batch', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.9048444Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_value', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.9056312Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_values', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.9062252Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'key_exists', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.9066746Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'scan_prefix', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.9073511Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'scan_range', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.9081218Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_column_families', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.9092169Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_database_stats', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.9102173Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'put_value', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.9116306Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'delete_value', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.9134529Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'write_batch', 'plugin_name': 'RocksDbPlugin'}
+2026-11-30T17:23:38.9274369Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'execute_sql_query', 'plugin_name': 'DatabricksPlugin'}
+2026-11-30T17:23:38.9284531Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_catalogs', 'plugin_name': 'DatabricksPlugin'}
+2026-11-30T17:23:38.9284789Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_schemas', 'plugin_name': 'DatabricksPlugin'}
+2026-11-30T17:23:38.9284895Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_tables', 'plugin_name': 'DatabricksPlugin'}
+2026-11-30T17:23:38.9295635Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'describe_table', 'plugin_name': 'DatabricksPlugin'}
+2026-11-30T17:23:38.9311588Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'execute_sql_query', 'plugin_name': 'DatabricksPlugin'}
+2026-11-30T17:23:38.9375031Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_catalogs', 'plugin_name': 'DatabricksPlugin'}
+2026-11-30T17:23:38.9375285Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_schemas', 'plugin_name': 'DatabricksPlugin'}
+2026-11-30T17:23:38.9375989Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_tables', 'plugin_name': 'DatabricksPlugin'}
+2026-11-30T17:23:38.9376089Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'describe_table', 'plugin_name': 'DatabricksPlugin'}
+2026-11-30T17:23:39.4617387Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_configured_tools', 'plugin_name': 'McpPlugin'}
+2026-11-30T17:23:39.4625386Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_configured_tools', 'plugin_name': 'McpPlugin'}[LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'call_tool', 'plugin_name': 'McpPlugin'}
+2026-11-30T17:23:39.4625898Z {"level":"INFO","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:23:39.4625898Z","message":""}
+2026-11-30T17:23:39.4631089Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'call_tool', 'plugin_name': 'McpPlugin'}
+2026-11-30T17:23:39.4891191Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_available_operations', 'plugin_name': 'OpenApiPlugin'}
+2026-11-30T17:23:39.4905113Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_available_apis', 'plugin_name': 'OpenApiPlugin'}
+2026-11-30T17:23:39.4913503Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'call_operation', 'plugin_name': 'OpenApiPlugin'}
+2026-11-30T17:23:39.5027594Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'execute_sql_query', 'plugin_name': 'SnowflakePlugin'}
+2026-11-30T17:23:39.503382Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_databases', 'plugin_name': 'SnowflakePlugin'}
+2026-11-30T17:23:39.5039242Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_schemas', 'plugin_name': 'SnowflakePlugin'}
+2026-11-30T17:23:39.504341Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_tables', 'plugin_name': 'SnowflakePlugin'}
+2026-11-30T17:23:39.5050125Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'describe_table', 'plugin_name': 'SnowflakePlugin'}
+2026-11-30T17:23:39.5099911Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_available_operations', 'plugin_name': 'OpenApiPlugin'}
+2026-11-30T17:23:39.5134724Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_available_apis', 'plugin_name': 'OpenApiPlugin'}
+2026-11-30T17:23:39.5134915Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'call_operation', 'plugin_name': 'OpenApiPlugin'}
+2026-11-30T17:23:39.5134999Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'execute_sql_query', 'plugin_name': 'SnowflakePlugin'}
+2026-11-30T17:23:39.5135067Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_databases', 'plugin_name': 'SnowflakePlugin'}
+2026-11-30T17:23:39.5157322Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_database_schema', 'plugin_name': 'SQLSchemaPlugin'}[LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_schemas', 'plugin_name': 'SnowflakePlugin'}
+2026-11-30T17:23:39.5158713Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_tables', 'plugin_name': 'SnowflakePlugin'}
+2026-11-30T17:23:39.5160323Z {"level":"INFO","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:23:39.5160323Z","message":""}
+2026-11-30T17:23:39.5164033Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'describe_table', 'plugin_name': 'SnowflakePlugin'}
+2026-11-30T17:23:39.5167145Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_table_schema', 'plugin_name': 'SQLSchemaPlugin'}
+2026-11-30T17:23:39.5171056Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_table_list', 'plugin_name': 'SQLSchemaPlugin'}
+2026-11-30T17:23:39.5179756Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_database_schema', 'plugin_name': 'SQLSchemaPlugin'}
+2026-11-30T17:23:39.5182569Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_table_schema', 'plugin_name': 'SQLSchemaPlugin'}
+2026-11-30T17:23:39.5187343Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_table_list', 'plugin_name': 'SQLSchemaPlugin'}
+2026-11-30T17:23:39.5278584Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'execute_query', 'plugin_name': 'SQLQueryPlugin'}
+2026-11-30T17:23:39.528404Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'execute_scalar', 'plugin_name': 'SQLQueryPlugin'}
+2026-11-30T17:23:39.5288377Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'validate_query', 'plugin_name': 'SQLQueryPlugin'}
+2026-11-30T17:23:39.5291721Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'query_database', 'plugin_name': 'SQLQueryPlugin'}
+2026-11-30T17:23:39.5325641Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'execute_query', 'plugin_name': 'SQLQueryPlugin'}
+2026-11-30T17:23:39.5331036Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'execute_scalar', 'plugin_name': 'SQLQueryPlugin'}
+2026-11-30T17:23:39.5336452Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'validate_query', 'plugin_name': 'SQLQueryPlugin'}
+2026-11-30T17:23:39.5340311Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'query_database', 'plugin_name': 'SQLQueryPlugin'}
+2026-11-30T17:23:39.6051678Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'search_tableau_content', 'plugin_name': 'TableauPlugin'}[LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'search_tableau_content', 'plugin_name': 'TableauPlugin'}
+2026-11-30T17:23:39.6054642Z {"level":"INFO","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:23:39.6054642Z","message":""}
+2026-11-30T17:23:39.605824Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_projects', 'plugin_name': 'TableauPlugin'}
+2026-11-30T17:23:39.6062588Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_projects', 'plugin_name': 'TableauPlugin'}
+2026-11-30T17:23:39.6065159Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_workbooks', 'plugin_name': 'TableauPlugin'}
+2026-11-30T17:23:39.6067259Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_workbooks', 'plugin_name': 'TableauPlugin'}
+2026-11-30T17:23:39.6070609Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_views', 'plugin_name': 'TableauPlugin'}
+2026-11-30T17:23:39.6073372Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_views', 'plugin_name': 'TableauPlugin'}
+2026-11-30T17:23:39.6076532Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_datasources', 'plugin_name': 'TableauPlugin'}
+2026-11-30T17:23:39.6077792Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_datasources', 'plugin_name': 'TableauPlugin'}
+2026-11-30T17:23:39.6080934Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_workbook_details', 'plugin_name': 'TableauPlugin'}[LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_workbook_details', 'plugin_name': 'TableauPlugin'}
+2026-11-30T17:23:39.6081634Z {"level":"INFO","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:23:39.6081634Z","message":""}
+2026-11-30T17:23:39.6257616Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_instances', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6263191Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_links', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6267942Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_instances', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6270502Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_parameters', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6271609Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_links', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6275229Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'describe_parameter', 'plugin_name': 'YamcsPlugin'}[LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_parameters', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.627588Z {"level":"INFO","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:23:39.627588Z","message":""}
+2026-11-30T17:23:39.628033Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_commands', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6282767Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'describe_parameter', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6285849Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_parameter_values', 'plugin_name': 'YamcsPlugin'}[LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_commands', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6286566Z {"level":"INFO","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:23:39.6286566Z","message":""}
+2026-11-30T17:23:39.6289891Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'get_parameter_values', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6291697Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_parameter_history', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6294996Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_parameter_history', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6297866Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_events', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6302044Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_events', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6304218Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_packets', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6306944Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_packets', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6309686Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_alarms', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6313658Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'list_alarms', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6316006Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'execute_archive_sql', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6320935Z [LOG] [PLUGIN_FUNCTION_LOGGER] Decorating function for plugin -- {'function_name': 'execute_archive_sql', 'plugin_name': 'YamcsPlugin'}
+2026-11-30T17:23:39.6850631Z [LOG] [SK_LOADER] Starting loader imports -- None
+2026-11-30T17:23:39.685312Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:23:39.6867388Z [LOG] [SK_LOADER] Starting loader imports -- None
+2026-11-30T17:23:39.6871986Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:23:39.7149621Z [LOG] [SK_LOADER] Completed imports -- None
+2026-11-30T17:23:39.7150624Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:23:39.7218926Z [LOG] [SK_LOADER] Completed imports -- None
+2026-11-30T17:23:39.7222812Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:23:43.1895591Z Warning: pydub not available. Audio conversion may fail for non-WAV formats.
+2026-11-30T17:23:43.5685485Z Warning: pydub not available. Audio conversion may fail for non-WAV formats.
+2026-11-30T17:24:00.1453251Z Initializing application...
+2026-11-30T17:24:10.4444685Z [LOG] [ASC] Redis enabled using Access Key -- None
+2026-11-30T17:24:10.4449158Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:24:17.4319023Z [LOG] Error retrieving app settings. -- {'error': 'Settings write ownership expired.', 'use_cosmos': True}
+2026-11-30T17:24:17.4347915Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:24:17.4348136Z Traceback (most recent call last):
+2026-11-30T17:24:17.4348191Z   File "/app/functions_settings.py", line 2064, in get_settings
+2026-11-30T17:24:17.4348262Z     settings_item = store.read(use_cosmos=use_cosmos)
+2026-11-30T17:24:17.4348316Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.434838Z   File "/app/app_settings_store.py", line 101, in read
+2026-11-30T17:24:17.4348431Z     return self._read_cosmos(token)[0]
+2026-11-30T17:24:17.4348476Z            ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.4348777Z   File "/app/app_settings_store.py", line 60, in _read_cosmos
+2026-11-30T17:24:17.4348828Z     document = self.container.read_item(
+2026-11-30T17:24:17.4348882Z                ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.4348928Z   File "/usr/lib/python3.12/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
+2026-11-30T17:24:17.4348981Z     return func(*args, **kwargs)
+2026-11-30T17:24:17.4349024Z            ^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.4349067Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/container.py", line 262, in read_item
+2026-11-30T17:24:17.4349127Z     return self.client_connection.ReadItem(document_link=doc_link, options=request_options, **kwargs)
+2026-11-30T17:24:17.4349174Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.434922Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 1394, in ReadItem
+2026-11-30T17:24:17.4349269Z     return self.Read(path, "docs", document_id, None, options, **kwargs)
+2026-11-30T17:24:17.4349325Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.4349374Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2746, in Read
+2026-11-30T17:24:17.4349429Z     result, last_response_headers = self.__Get(path, request_params, headers, **kwargs)
+2026-11-30T17:24:17.4349474Z                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.434952Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2808, in __Get
+2026-11-30T17:24:17.4349576Z     return synchronized_request.SynchronizedRequest(
+2026-11-30T17:24:17.434962Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.4349665Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 214, in SynchronizedRequest
+2026-11-30T17:24:17.4349711Z     return _retry_utility.Execute(
+2026-11-30T17:24:17.4349761Z            ^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.4349805Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 97, in Execute
+2026-11-30T17:24:17.4349852Z     result = ExecuteFunction(function, global_endpoint_manager, *args, **kwargs)
+2026-11-30T17:24:17.4349894Z              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.4349939Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 199, in ExecuteFunction
+2026-11-30T17:24:17.434999Z     return function(*args, **kwargs)
+2026-11-30T17:24:17.4350029Z            ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.435007Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 148, in _Request
+2026-11-30T17:24:17.4350114Z     raise exceptions.CosmosResourceNotFoundError(message=data, response=response)
+2026-11-30T17:24:17.4350162Z azure.cosmos.exceptions.CosmosResourceNotFoundError: (NotFound) The read session is not available for the input session token.
+2026-11-30T17:24:17.435021Z ActivityId: f9df5163-1f83-4e9c-8eca-64e974497239, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:24:17.4350249Z Code: NotFound
+2026-11-30T17:24:17.4350293Z Message: The read session is not available for the input session token.
+2026-11-30T17:24:17.4350339Z ActivityId: f9df5163-1f83-4e9c-8eca-64e974497239, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:24:17.4350384Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:24:17.4350384Z","message":""}
+2026-11-30T17:24:17.4350426Z During handling of the above exception, another exception occurred:
+2026-11-30T17:24:17.4350464Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:24:17.4350464Z","message":""}
+2026-11-30T17:24:17.4350502Z Traceback (most recent call last):
+2026-11-30T17:24:17.4350544Z   File "/app/functions_settings.py", line 2066, in get_settings
+2026-11-30T17:24:17.4350592Z     settings_item = store.write(normalize_loaded_settings, defaults=default_settings)
+2026-11-30T17:24:17.4350642Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.4350683Z   File "/app/app_settings_store.py", line 113, in write
+2026-11-30T17:24:17.435073Z     return self._write(transform, expected_etag=expected_etag, defaults=defaults)
+2026-11-30T17:24:17.4350774Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.4350832Z   File "/app/app_settings_store.py", line 172, in _write
+2026-11-30T17:24:17.435088Z     raise SettingsConflictError("Settings write ownership expired.")
+2026-11-30T17:24:17.4350932Z app_settings_store.SettingsConflictError: Settings write ownership expired.
+2026-11-30T17:24:17.4374419Z 169.254.129.7 - - [30/Nov/2026:17:24:17 +0000] "GET /external/healthcheck HTTP/1.1" 500 265 "-" "HealthCheck/1.0"
+2026-11-30T17:24:17.4382371Z [2026-11-30 17:24:17,435] ERROR in app: Exception on /external/healthcheck [GET]
+2026-11-30T17:24:17.4382512Z Traceback (most recent call last):
+2026-11-30T17:24:17.438259Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+2026-11-30T17:24:17.4382646Z     response = self.full_dispatch_request()
+2026-11-30T17:24:17.438269Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.4382735Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+2026-11-30T17:24:17.4382801Z     rv = self.handle_user_exception(e)
+2026-11-30T17:24:17.4382848Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.4382899Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 915, in full_dispatch_request
+2026-11-30T17:24:17.4382944Z     rv = self.preprocess_request()
+2026-11-30T17:24:17.4382985Z          ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.4383048Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1291, in preprocess_request
+2026-11-30T17:24:17.4383102Z     rv = self.ensure_sync(before_func)()
+2026-11-30T17:24:17.4383148Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:17.4383195Z   File "/app/app.py", line 343, in ensure_application_initialized
+2026-11-30T17:24:17.4383249Z     initialize_application()
+2026-11-30T17:24:17.4383309Z   File "/app/app.py", line 305, in initialize_application
+2026-11-30T17:24:17.4383362Z     redis_hostname = settings.get('redis_url', '').strip().split('.')[0]
+2026-11-30T17:24:17.4383413Z                      ^^^^^^^^^^^^
+2026-11-30T17:24:17.4383463Z AttributeError: 'NoneType' object has no attribute 'get'
+2026-11-30T17:24:20.7087708Z [LOG] [ENHANCED_CITATIONS] Storage client configured without startup container checks. -- {'authentication_type': 'key', 'container_count': 5}
+2026-11-30T17:24:20.7091336Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:24:20.7099935Z Ensured custom_logo.png exists and matches current settings.
+2026-11-30T17:24:20.710067Z Ensured custom_logo_dark.png exists and matches current settings.
+2026-11-30T17:24:20.710083Z Setting up Application Insights logging...
+2026-11-30T17:24:20.7625085Z Exporter is missing a valid region.
+2026-11-30T17:24:20.7660642Z Exporter is missing a valid region.
+2026-11-30T17:24:20.8159457Z [AZURE_MONITOR] Application Insights enabled for 'azure_monitor' logger
+2026-11-30T17:24:20.8160046Z [AZURE_MONITOR] Testing exception capture...
+2026-11-30T17:24:20.817171Z [AZURE_MONITOR] Exception capture test completed
+2026-11-30T17:24:20.8598055Z At least one global agent already exists.
+2026-11-30T17:24:29.285907Z Initializing application...
+2026-11-30T17:24:31.3575835Z Initializing application...
+2026-11-30T17:24:39.5640383Z [LOG] [ASC] Redis enabled using Access Key -- None
+2026-11-30T17:24:39.5642447Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:24:41.2906384Z Logging timer background task started.
+2026-11-30T17:24:41.2943779Z Approval expiration background task started.
+2026-11-30T17:24:41.2988465Z Retention policy background task started.
+2026-11-30T17:24:41.3021653Z Control Center auto-refresh background task started.
+2026-11-30T17:24:41.304916Z Cosmos throughput autoscale background task started.
+2026-11-30T17:24:41.3061446Z Workflow scheduler background task started.
+2026-11-30T17:24:41.3120637Z File Sync scheduler background task started.
+2026-11-30T17:24:41.3227269Z Tabular generated-output scheduler background task started.
+2026-11-30T17:24:41.3235477Z Data Management scheduler background task started.
+2026-11-30T17:24:41.3266503Z Document search metadata sync background task started.
+2026-11-30T17:24:41.3794469Z App maintenance background task started.
+2026-11-30T17:24:41.398738Z Key Vault secret reminder background task started.
+2026-11-30T17:24:51.7750981Z [LOG] Error retrieving app settings. -- {'error': 'Another settings save is in progress. Please retry.', 'use_cosmos': True}
+2026-11-30T17:24:51.7784085Z [SIMPLE_CHAT_LOG_EVENT]
+2026-11-30T17:24:51.7784336Z Traceback (most recent call last):
+2026-11-30T17:24:51.7784393Z   File "/app/functions_settings.py", line 2064, in get_settings
+2026-11-30T17:24:51.7784458Z     settings_item = store.read(use_cosmos=use_cosmos)
+2026-11-30T17:24:51.7784504Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7784549Z   File "/app/app_settings_store.py", line 101, in read
+2026-11-30T17:24:51.7784608Z     return self._read_cosmos(token)[0]
+2026-11-30T17:24:51.7784653Z            ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7784702Z   File "/app/app_settings_store.py", line 60, in _read_cosmos
+2026-11-30T17:24:51.7784754Z     document = self.container.read_item(
+2026-11-30T17:24:51.7784801Z                ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7784857Z   File "/usr/lib/python3.12/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
+2026-11-30T17:24:51.7784909Z     return func(*args, **kwargs)
+2026-11-30T17:24:51.7784958Z            ^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7785008Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/container.py", line 262, in read_item
+2026-11-30T17:24:51.7785057Z     return self.client_connection.ReadItem(document_link=doc_link, options=request_options, **kwargs)
+2026-11-30T17:24:51.7785118Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7785171Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 1394, in ReadItem
+2026-11-30T17:24:51.7785223Z     return self.Read(path, "docs", document_id, None, options, **kwargs)
+2026-11-30T17:24:51.7785274Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7785334Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2746, in Read
+2026-11-30T17:24:51.7785385Z     result, last_response_headers = self.__Get(path, request_params, headers, **kwargs)
+2026-11-30T17:24:51.7785434Z                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7785483Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2808, in __Get
+2026-11-30T17:24:51.7785545Z     return synchronized_request.SynchronizedRequest(
+2026-11-30T17:24:51.7785595Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7785646Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 214, in SynchronizedRequest
+2026-11-30T17:24:51.77857Z     return _retry_utility.Execute(
+2026-11-30T17:24:51.7785745Z            ^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7785804Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 97, in Execute
+2026-11-30T17:24:51.7785857Z     result = ExecuteFunction(function, global_endpoint_manager, *args, **kwargs)
+2026-11-30T17:24:51.7785908Z              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.778596Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 199, in ExecuteFunction
+2026-11-30T17:24:51.7786024Z     return function(*args, **kwargs)
+2026-11-30T17:24:51.7786069Z            ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7786117Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 148, in _Request
+2026-11-30T17:24:51.7786171Z     raise exceptions.CosmosResourceNotFoundError(message=data, response=response)
+2026-11-30T17:24:51.7786223Z azure.cosmos.exceptions.CosmosResourceNotFoundError: (NotFound) The read session is not available for the input session token.
+2026-11-30T17:24:51.7786287Z ActivityId: d193710f-f6d9-4261-89b7-da9684088f7b, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:24:51.7786335Z Code: NotFound
+2026-11-30T17:24:51.7786385Z Message: The read session is not available for the input session token.
+2026-11-30T17:24:51.7786441Z ActivityId: d193710f-f6d9-4261-89b7-da9684088f7b, Microsoft.Azure.Documents.Common/2.14.0
+2026-11-30T17:24:51.778649Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:24:51.778649Z","message":""}
+2026-11-30T17:24:51.7786549Z During handling of the above exception, another exception occurred:
+2026-11-30T17:24:51.7786597Z {"level":"ERROR","machineName":"ln1sdlwk00055O","containerName":"oigsimchat-dev-app","resourceId":"","timestamp":"2026-11-30T17:24:51.7786597Z","message":""}
+2026-11-30T17:24:51.7786642Z Traceback (most recent call last):
+2026-11-30T17:24:51.7786691Z   File "/app/functions_settings.py", line 2066, in get_settings
+2026-11-30T17:24:51.7786746Z     settings_item = store.write(normalize_loaded_settings, defaults=default_settings)
+2026-11-30T17:24:51.7786806Z                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7786857Z   File "/app/app_settings_store.py", line 113, in write
+2026-11-30T17:24:51.7786914Z     return self._write(transform, expected_etag=expected_etag, defaults=defaults)
+2026-11-30T17:24:51.7786965Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7787027Z   File "/app/app_settings_store.py", line 130, in _write
+2026-11-30T17:24:51.778708Z     raise SettingsUnavailableError("Another settings save is in progress. Please retry.")
+2026-11-30T17:24:51.7787135Z app_settings_store.SettingsUnavailableError: Another settings save is in progress. Please retry.
+2026-11-30T17:24:51.7810161Z 169.254.129.7 - - [30/Nov/2026:17:24:51 +0000] "GET /external/healthcheck HTTP/1.1" 500 265 "-" "HealthCheck/1.0"
+2026-11-30T17:24:51.7814714Z [2026-11-30 17:24:51,778] ERROR in app: Exception on /external/healthcheck [GET]
+2026-11-30T17:24:51.7814855Z Traceback (most recent call last):
+2026-11-30T17:24:51.7814932Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+2026-11-30T17:24:51.7814995Z     response = self.full_dispatch_request()
+2026-11-30T17:24:51.7815046Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7815095Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+2026-11-30T17:24:51.7815146Z     rv = self.handle_user_exception(e)
+2026-11-30T17:24:51.7815209Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7815259Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 915, in full_dispatch_request
+2026-11-30T17:24:51.7815311Z     rv = self.preprocess_request()
+2026-11-30T17:24:51.7815359Z          ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7815412Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1291, in preprocess_request
+2026-11-30T17:24:51.7815475Z     rv = self.ensure_sync(before_func)()
+2026-11-30T17:24:51.7815526Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:51.7815573Z   File "/app/app.py", line 343, in ensure_application_initialized
+2026-11-30T17:24:51.7815626Z     initialize_application()
+2026-11-30T17:24:51.7815684Z   File "/app/app.py", line 305, in initialize_application
+2026-11-30T17:24:51.7815736Z     redis_hostname = settings.get('redis_url', '').strip().split('.')[0]
+2026-11-30T17:24:51.7815791Z                      ^^^^^^^^^^^^
+2026-11-30T17:24:51.7815844Z AttributeError: 'NoneType' object has no attribute 'get'
+2026-11-30T17:24:59.9365145Z [2026-11-30 17:24:59,933] ERROR in app: Exception on /robots933456.txt [GET]
+2026-11-30T17:24:59.9365725Z Traceback (most recent call last):
+2026-11-30T17:24:59.9365803Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+2026-11-30T17:24:59.9365887Z     response = self.full_dispatch_request()
+2026-11-30T17:24:59.9366008Z                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:59.9366063Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+2026-11-30T17:24:59.9366121Z     rv = self.handle_user_exception(e)
+2026-11-30T17:24:59.9366177Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:59.9366246Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 915, in full_dispatch_request
+2026-11-30T17:24:59.9366305Z     rv = self.preprocess_request()
+2026-11-30T17:24:59.936636Z          ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:59.9366426Z   File "/usr/lib/python3.12/site-packages/flask/app.py", line 1291, in preprocess_request
+2026-11-30T17:24:59.9366481Z     rv = self.ensure_sync(before_func)()
+2026-11-30T17:24:59.9366534Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:59.9366585Z   File "/app/app.py", line 343, in ensure_application_initialized
+2026-11-30T17:24:59.9366655Z     initialize_application()
+2026-11-30T17:24:59.9366715Z   File "/app/app.py", line 313, in initialize_application
+2026-11-30T17:24:59.9366773Z     sanitized_settings_cache = sanitize_settings_for_logging(app_settings_cache.get_settings_cache())
+2026-11-30T17:24:59.9366837Z                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:59.9366894Z   File "/app/app_settings_store.py", line 101, in read
+2026-11-30T17:24:59.9366948Z     return self._read_cosmos(token)[0]
+2026-11-30T17:24:59.9367002Z            ^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:59.9367062Z   File "/app/app_settings_store.py", line 60, in _read_cosmos
+2026-11-30T17:24:59.9367109Z     document = self.container.read_item(
+2026-11-30T17:24:59.9367159Z                ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:59.9367208Z   File "/usr/lib/python3.12/site-packages/azure/core/tracing/decorator.py", line 119, in wrapper_use_tracer
+2026-11-30T17:24:59.936727Z     return func(*args, **kwargs)
+2026-11-30T17:24:59.9367319Z            ^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:59.9367368Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/container.py", line 262, in read_item
+2026-11-30T17:24:59.9367436Z     return self.client_connection.ReadItem(document_link=doc_link, options=request_options, **kwargs)
+2026-11-30T17:24:59.9367491Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:59.9367543Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 1394, in ReadItem
+2026-11-30T17:24:59.9367619Z     return self.Read(path, "docs", document_id, None, options, **kwargs)
+2026-11-30T17:24:59.9367687Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:59.9367741Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2746, in Read
+2026-11-30T17:24:59.9367803Z     result, last_response_headers = self.__Get(path, request_params, headers, **kwargs)
+2026-11-30T17:24:59.9367856Z                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:59.9367912Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_cosmos_client_connection.py", line 2808, in __Get
+2026-11-30T17:24:59.936798Z     return synchronized_request.SynchronizedRequest(
+2026-11-30T17:24:59.9368035Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:59.9368088Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 214, in SynchronizedRequest
+2026-11-30T17:24:59.9368143Z     return _retry_utility.Execute(
+2026-11-30T17:24:59.9368198Z            ^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:59.9368251Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 97, in Execute
+2026-11-30T17:24:59.9368306Z     result = ExecuteFunction(function, global_endpoint_manager, *args, **kwargs)
+2026-11-30T17:24:59.9368366Z              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:59.9368419Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_retry_utility.py", line 199, in ExecuteFunction
+2026-11-30T17:24:59.9368474Z     return function(*args, **kwargs)
+2026-11-30T17:24:59.936852Z            ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-30T17:24:59.936858Z   File "/usr/lib/python3.12/site-packages/azure/cosmos/_synchronized_request.py", line 148, in _Request
+2026-11-30T17:24:59.9368634Z     raise exceptions.CosmosResourceNotFoundError(message=data, response=response)
